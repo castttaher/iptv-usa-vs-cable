@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iptv-usa-vs-cable.vercel.app/sitemap.xml
